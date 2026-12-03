@@ -2,10 +2,10 @@
 
 Técnico em Informática pelo **IFCE** e futuro aluno de **Ciência da Computação na Unifor** (2027), em **Fortaleza-CE**.
 
-Estou me formando em duas frentes que se completam:
+Duas frentes que se completam:
 
-- 🤖 **Automação com IA**: n8n, agentes de IA, engenharia de prompt e soluções para pequenos negócios
 - 📊 **Análise de dados**: Excel, SQL, Python, Power BI e Git/GitHub
+- 🤖 **Automação com IA**: n8n, agentes de IA e engenharia de prompt
 
 Hoje trabalho com atendimento técnico e monitoramento de CFTV. Antes, fui Jovem Aprendiz no setor de frotas e segurança eletrônica, com telemetria de rastreadores e conectividade M2M/IoT.
 
@@ -23,7 +23,7 @@ Hoje trabalho com atendimento técnico e monitoramento de CFTV. Antes, fui Jovem
 
 ## 🚧 Projetos
 
-Projetos de portfólio **feitos com IA (Claude) e revisados por mim** enquanto estudo. A meta é conseguir refazer cada um sozinho ao longo da formação.
+Projetos de portfólio **feitos com IA (Claude)**, com ideia, decisões e revisão minhas.
 
 | Projeto | O que mostra | Links |
 |---|---|---|
@@ -36,4 +36,4 @@ Projetos de portfólio **feitos com IA (Claude) e revisados por mim** enquanto e
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/talles-eduardo-6129a1394/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:talleseduardo27xp@gmail.com)
 
-Aberto a oportunidades em tecnologia, dados ou automação em Fortaleza (presencial ou híbrido).
+Busco vaga de analista de dados júnior em Fortaleza: presencial, híbrido ou remoto.
